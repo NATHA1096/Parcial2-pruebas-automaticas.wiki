@@ -9,4 +9,4 @@
 # Aplicaciones
 ## Mileage
   
-* <a href="">Estrategia de pruebas</a>
+* <a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/wiki/Mileage-Estrategia-de-pruebas">Estrategia de pruebas</a>
