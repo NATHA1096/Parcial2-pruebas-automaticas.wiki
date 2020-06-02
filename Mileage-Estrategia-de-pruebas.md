@@ -17,10 +17,10 @@ Características clave:
 
 Esta app permite calcular el kilometraje de su automóvil de una manera simple y directa para evaluar su economía de combustible. Simplemente ingrese una distancia (en millas o kilómetros) y una cantidad de gas (en galones o litros) y calculará por usted:
 
-1.Millas por galón
-2.Galones por 100 millas
-3.Kilómetros por litro
-4Litros por 100 kilómetros
+1. Millas por galón
+2. Galones por 100 millas
+3. Kilómetros por litro
+4. Litros por 100 kilómetros
 
 ## Contexto de ejecución del proceso de pruebas
 Se cuenta solo con tres integrantes en el equipo, en donde cada integrante tiene ...
