@@ -1,13 +1,33 @@
 # Estrategia de pruebas
 ## Descripción de la aplicación
-Habitica es un gestor de tareas que nos permite cumplir nuestros objetivos diarios posteando actividades, utilizando un sistema de premios o recompensa y posteando habitos que interfieran en nuestra forma de vivir.
+Es una aplicación de finanzas para Android 1.6 y superior, desarrollada por Evan Charlton. Permite importar y exportar datos en varios formatos, por lo que es fácil de sincronizar con sus registros existentes.
 
-La **arquitectura** de esta aplicación es Kotlin que corre sobre la máquina virtual de JAVA, el proyecto está construido con Gradle como administrador de paquetes incluyendo Android-tools. La aplicación sigue la arquitectura de cliente-servidor, donde el servidor utiliza el framework Express.js corriendo en Node.js y el cliente es la aplicación nativa.
+Características clave:
+
+* Soporte de vehículos múltiples
+* Todos los gráficos nuevos (gracias a aiCharts)
+* Campos de relleno personalizables
+* Unidades de medida por vehículo
+* Todas las estadísticas nuevas.
+* Importación mejorada de CSV
+* Importación y exportación optimizadas
+* Copias de seguridad automáticas de tarjeta SD
+* Todos los tipos de vehículos nuevos.
+* Plantillas de intervalos de servicio
+
+Esta app permite calcular el kilometraje de su automóvil de una manera simple y directa para evaluar su economía de combustible. Simplemente ingrese una distancia (en millas o kilómetros) y una cantidad de gas (en galones o litros) y calculará por usted:
+
+-Millas por galón
+-Galones por 100 millas
+-Kilómetros por litro
+-Litros por 100 kilómetros
 
 ## Contexto de ejecución del proceso de pruebas
-Para nuestro segundo sprint se cuenta con 3 Ingenieros y 4 horas semanales cada uno, los recursos a nivel general son simuladores Android del sitio web Genymotion de los cuales hemos tomado 3 para hacer una matriz de dispositivos.
- 
-Las maquinas disponibles para las pruebas son:
+Se cuenta solo con tres integrantes en el equipo, en donde cada integrante tiene ...
+
+Dentro de las x horas establecidas se incluye el tiempo de documentación del proceso y resultado de las pruebas.
+
+Además se cuenta con las siguiente máquinas para realizar las pruebas:
 | Especificaciones |
 |----|
 | Dell Intel Core i7, RAM 16GB, 64 bit, Windows |
@@ -16,33 +36,22 @@ Las maquinas disponibles para las pruebas son:
 
 | Matriz de dispositivos |
 |----|
-| Google Nexus 6, Android 8.0 API 26, 64 bit, 1440*2560 |
-| Motorola Moto X, Android 4.4 API 19, 720*1280 |
+| Xiaomi Redmi Note 7, Procesador Snapdragon 660, RAM 3-6GB, SSD 128GB |
+| MOTO E4 PLUS, Procesador Mediatek MT6737, RAM 3Gb, SSD 16GB |
 | Samsung A10, Android 9.0 API 28, 720*1520 |
 
 
 ## Objetivos del proceso de pruebas
 
-  * Detectar defectos de la aplicación a través de pruebas BDT.
-  * Ejecutar pruebas utilizando una matriz de dispositivos.
+* Realizar Pruebas exploratorias sobre la aplicación movil Mileage para conocer cuales son sus principales funcionalidades.
+* Evaluar la calidad de la suite de pruebas usando los mutantes creados.
+* Realizar Pruebas VRT para hallar defectos en la interfaz gráfica.
+* Presentar reportes de cada prueba para su analisis.
+* Automatizar escenarios básicos que no esten contemplados en la suite de pruebas.
+* Construir una aplicación que automatice las pruebas sobre los mutantes y sobre la aplicacion limpia y reportar los fallos detectados.
 
 ## Funcionalidades a probar
-  * Login
-  * Registro
-  * Editar avatar
-  * Cambio de lenguaje de la aplicación
-  * Visualizar tarea
-  * Habitos
-  * Tareas pendientes
-  * Tarea diarias
-  * Recompensas
-  * Realizar busqueda de tareas
-  * Crear equipo
-  * Invitar amigos a un equipo
-  * Editar equipo
-  * Invitar a una mision
-  * Visualizar miembros del equipo
-  * Enviar mensajes a miembros del equipo
+  * 
 
 ## Tipos y niveles de pruebas
-Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre 15 funcionalidades de la aplicación móvil utilizando las herramienta calabash. Esto se realiza con el objetivo de detectar defectos en la aplicación. 
+Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre las principales funcionalidades de la aplicación móvil utilizando las herramienta Calabash. Estos scripts se van a correr sobre el apk limpia, y el apk de cada mutante generado con sus respectivos screenshots. Luego se realizará VRT usando los screenshots tomados con el objetivo de detectar defectos en la aplicación. 
