@@ -59,6 +59,8 @@ Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre las princip
 ### Pruebas exploratorias
 Como esta es la primera vez que se realizan pruebas sobre esta aplicación, es conveniente realizar pruebas exploratorias para identificar las funcionalidades de esta y su funcionamiento. Las funcionalidades se encuentran en secciones en esta misma pagina de la wiki y adicionalmente a continuación se muestra un vídeo con el proceso realizado.
 
+![alt-txt](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/pruebas-exploratorias.gif)
+
 Complementando estas pruebas exploratorias pudimos identificar mejoras en la **usabilidad**. por ejemplo, no es claro el objetivo de la aplicación ni como debía ser el flujo de navegación para completar las funcionalidades. Además que los diseños no son nada atractivos para el usuario y se siente incomodo al utilizarla.
 
 
