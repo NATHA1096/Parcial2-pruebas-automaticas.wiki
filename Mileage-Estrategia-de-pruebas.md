@@ -43,15 +43,22 @@ Además se cuenta con las siguiente máquinas para realizar las pruebas:
 
 ## Objetivos del proceso de pruebas
 
-* Realizar Pruebas exploratorias sobre la aplicación movil Mileage para conocer cuales son sus principales funcionalidades.
-* Evaluar la calidad de la suite de pruebas usando los mutantes creados.
+* Realizar Pruebas exploratorias sobre la aplicación móvil Mileage para conocer cuales son sus principales funcionalidades.
 * Realizar Pruebas VRT para hallar defectos en la interfaz gráfica.
-* Presentar reportes de cada prueba para su analisis.
-* Automatizar escenarios básicos que no esten contemplados en la suite de pruebas.
-* Construir una aplicación que automatice las pruebas sobre los mutantes y sobre la aplicacion limpia y reportar los fallos detectados.
+* Automatizar escenarios básicos que no estén contemplados en la suite de pruebas.
+* Construir una herramienta de automatización que permita correr los scripts de prueba.
 
 ## Funcionalidades a probar
   * 
 
 ## Tipos y niveles de pruebas
 Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre las principales funcionalidades de la aplicación móvil utilizando las herramienta Calabash. Estos scripts se van a correr sobre el apk limpia, y el apk de cada mutante generado con sus respectivos screenshots. Luego se realizará VRT usando los screenshots tomados con el objetivo de detectar defectos en la aplicación. 
+
+## Resultados
+
+### Pruebas exploratorias
+Como esta es la primera vez que se realizan pruebas sobre esta aplicación, es conveniente realizar pruebas exploratorias para identificar las funcionalidades de esta y su funcionamiento. Las funcionalidades se encuentran en secciones en esta misma pagina de la wiki y adicionalmente a continuación se muestra un vídeo con el proceso realizado.
+
+Complementando estas pruebas exploratorias pudimos identificar mejoras en la **usabilidad**. por ejemplo, no es claro el objetivo de la aplicación ni como debía ser el flujo de navegación para completar las funcionalidades. Además que los diseños no son nada atractivos para el usuario y se siente incomodo al utilizarla.
+
+
