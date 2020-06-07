@@ -103,13 +103,7 @@ A continuación se encuentra el material que nos indica el funcionamiento de la 
 
 ![alt-txt](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/pruebasHerramienta.gif)
 
-### Conclusiones
-
-* **Pruebas BDT**
-1. Al probar en sistemas operativos de versiones bajo 5.1 la aplicación base maneja un comportamiento inestable y se reinicia en algunos escenarios pero no de manera frecuente, es esporádico.
-2. Al determinar las funciones base de la aplicación por medio de las pruebas exploratorias, es posible diseñar una estrategia de pruebas que cumpla con un alto indice de efectividad y poder determinar si una aplicación es apta en un tiempo corto.
-3. Continuamos con la inquietud de probar nuestros scripts en una matriz de dispositivos, desconocemos si es mas efectivo crear scripts por tamaños de pantalla o utilizar un step definition para buscar los elementos dentro de la interfaz y que se ejecute la lógica del script, esta inquietud hace que aun incurramos en un posible flaky test.
-* **Pruebas VRT**
+### Pruebas de tipo VRT
 Teniendo en cuenta los screenshots tomados de las pruebas BDT que se corrieron para el apk base y los apks modificados con mutantes se realizaron pruebas de tipo VRT usando la herramienta ResembleJS para  analizar y comparar estos screenshots y detectar defectos.
 
 A continuación dejamos registro de los defectos encontrados, estos defectos se repiten en varios de los apks modificados con mutantes:
@@ -130,6 +124,12 @@ A continuación dejamos registro de los defectos encontrados, estos defectos se 
 
 <br>
 <br>
+
+### Conclusiones
+
+1. Al probar en sistemas operativos de versiones bajo 5.1 la aplicación base maneja un comportamiento inestable y se reinicia en algunos escenarios pero no de manera frecuente, es esporádico.
+2. Al determinar las funciones base de la aplicación por medio de las pruebas exploratorias, es posible diseñar una estrategia de pruebas que cumpla con un alto indice de efectividad y poder determinar si una aplicación es apta en un tiempo corto.
+3. Continuamos con la inquietud de probar nuestros scripts en una matriz de dispositivos, desconocemos si es mas efectivo crear scripts por tamaños de pantalla o utilizar un step definition para buscar los elementos dentro de la interfaz y que se ejecute la lógica del script, esta inquietud hace que aun incurramos en un posible flaky test.
 
 
 
