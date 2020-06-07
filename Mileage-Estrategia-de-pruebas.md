@@ -103,6 +103,8 @@ A continuación se encuentra el material que nos indica el funcionamiento de la 
 
 ![alt-txt](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/pruebasHerramienta.gif)
 
+<br>
+
 ### Pruebas de tipo VRT
 Teniendo en cuenta los screenshots tomados de las pruebas BDT que se corrieron para el apk base y los apks modificados con mutantes se realizaron pruebas de tipo VRT usando la herramienta ResembleJS para  analizar y comparar estos screenshots y detectar defectos.
 
@@ -121,6 +123,38 @@ A continuación dejamos registro de los defectos encontrados, estos defectos se 
 <img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_0_base.png" width="30%" />
 <img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_0_mut7.png" width="30%" />
 <img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_0_vtr.png" width="30%" />
+
+<br>
+<br>
+
+### Scenario: Revisar estadisticas
+
+* Al intentar ir a la sección de Estadísticas de la aplicación, se salía de la aplicación quedando en la pantalla de aplicaciones del celular. Este defecto se presento en varios apks modificados con diferentes mutantes. a continuación se muestra evidencia de la comparación con el apk del mutante 3
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante3/screenshot_1_base.png">Ejecución apk base</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante3/screenshot_1_mut3.png">Ejecución apk mutante 7</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante3/screenshot_1_vrt.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante3/screenshot_1_base.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante3/screenshot_1_mut3.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante3/screenshot_1_vrt.png" width="30%" />
+
+<br>
+<br>
+
+* Al intentar ir a la sección de Estadísticas de la aplicación, no cargaba nada quedando la pantalla totalmente en negro. Este defecto se presento en varios apks modificados con diferentes mutantes. a continuación se muestra evidencia de la comparación con el apk del mutante 3
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_base.png">Ejecución apk base</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_mut7.png">Ejecución apk mutante 7</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_vrt.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_base.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_mut.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_vrt.png" width="30%" />
 
 <br>
 <br>
