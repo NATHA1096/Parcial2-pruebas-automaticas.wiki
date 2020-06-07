@@ -101,7 +101,7 @@ En cuanto a la herramienta, utilizamos lo siguiente para poder automatizar el pr
 
 A continuación se encuentra el material que nos indica el funcionamiento de la herramienta de automatización:
 
-![alt-txt](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/pruebas_BDT.gif)
+![alt-txt](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/pruebasHerramienta.gif)
 
 ### Conclusiones
 
