@@ -69,4 +69,10 @@ Complementando estas pruebas exploratorias pudimos identificar mejoras en la **u
 
 ### Conclusiones
 
+#### Pruebas BDT
+
+#### Pruebas VRT
+
+
+
 
