@@ -110,6 +110,26 @@ A continuación se encuentra el material que nos indica el funcionamiento de la 
 2. Al determinar las funciones base de la aplicación por medio de las pruebas exploratorias, es posible diseñar una estrategia de pruebas que cumpla con un alto indice de efectividad y poder determinar si una aplicación es apta en un tiempo corto.
 3. Continuamos con la inquietud de probar nuestros scripts en una matriz de dispositivos, desconocemos si es mas efectivo crear scripts por tamaños de pantalla o utilizar un step definition para buscar los elementos dentro de la interfaz y que se ejecute la lógica del script, esta inquietud hace que aun incurramos en un posible flaky test.
 * **Pruebas VRT**
+Teniendo en cuenta los screenshots tomados de las pruebas BDT que se corrieron para el apk base y los apks modificados con mutantes se realizaron pruebas de tipo VRT usando la herramienta ResembleJS para  analizar y comparar estos screenshots y detectar defectos.
+
+A continuación dejamos registro de los defectos encontrados, estos defectos se repiten en varios de los apks modificados con mutantes:
+
+### Scenario: Recargar de combustible el vehiculo
+
+* Al intentar cargar la página principal de la aplicación que es donde sale el formulario para el combustible de un vehiculo, no carga correctamente. Este defecto se presento en varios apks modificados con diferentes mutantes. a continuación se muestra evidencia de la comparación con el apk del mutante 7
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_0_base.png">Ejecución apk base</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_0_mut7.png">Ejecución apk mutante 7</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_0_vtr.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_0_base.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_0_mut7.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_0_vtr.png" width="30%" />
+
+<br>
+<br>
 
 
 
