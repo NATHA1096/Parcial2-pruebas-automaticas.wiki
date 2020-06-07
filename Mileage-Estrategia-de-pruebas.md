@@ -49,13 +49,17 @@ Además se cuenta con las siguiente máquinas para realizar las pruebas:
 * Construir una herramienta de automatización que permita correr los scripts de prueba.
 
 ## Funcionalidades a probar
-  * 
+Nos hemos decidido enfocar en probar funcionalidades básicas de la aplicación a manera de pruebas de sistema.
+  * Recarga de combustible.
+  * Revisión de estadisticas (especial para VRT)
+  * Registro de vehiculo. 
 
 ## Tipos y niveles de pruebas
 Las pruebas a realizar son pruebas a nivel sistema de tipo BDT sobre las principales funcionalidades de la aplicación móvil utilizando las herramienta Calabash. Estos scripts se van a correr sobre el apk limpia, y el apk de cada mutante generado con sus respectivos screenshots. Luego se realizará VRT usando los screenshots tomados con el objetivo de detectar defectos en la aplicación. 
 
 ## Resultados
-
+A continuación compartimos los resultados en nuestras pruebas exploratorias, en la ejecución de las funcionalidades por medio de la herramienta calabash y los resultados de las pruebas tipo VRT.
+ 
 ### Pruebas exploratorias
 Como esta es la primera vez que se realizan pruebas sobre esta aplicación, es conveniente realizar pruebas exploratorias para identificar las funcionalidades de esta y su funcionamiento. Las funcionalidades se encuentran en secciones en esta misma pagina de la wiki y adicionalmente a continuación se muestra un vídeo con el proceso realizado.
 
@@ -70,7 +74,9 @@ Complementando estas pruebas exploratorias pudimos identificar mejoras en la **u
 ### Conclusiones
 
 * Pruebas BDT
-
+1.
+2. 
+3. 
 * Pruebas VRT
 
 
