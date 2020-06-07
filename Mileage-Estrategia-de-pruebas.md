@@ -133,7 +133,7 @@ A continuación dejamos registro de los defectos encontrados, estos defectos se 
 
 <a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante3/screenshot_1_base.png">Ejecución apk base</a>
 
-<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante3/screenshot_1_mut3.png">Ejecución apk mutante 7</a>
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante3/screenshot_1_mut3.png">Ejecución apk mutante 3</a>
 
 <a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante3/screenshot_1_vrt.png">VRT</a>
 
@@ -144,7 +144,7 @@ A continuación dejamos registro de los defectos encontrados, estos defectos se 
 <br>
 <br>
 
-* Al intentar ir a la sección de Estadísticas de la aplicación, no cargaba nada quedando la pantalla totalmente en negro. Este defecto se presento en varios apks modificados con diferentes mutantes. a continuación se muestra evidencia de la comparación con el apk del mutante 3
+* Al intentar ir a la sección de Estadísticas de la aplicación, no cargaba nada quedando la pantalla totalmente en negro. Este defecto se presento en varios apks modificados con diferentes mutantes. a continuación se muestra evidencia de la comparación con el apk del mutante 7
 
 <a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_base.png">Ejecución apk base</a>
 
@@ -153,8 +153,70 @@ A continuación dejamos registro de los defectos encontrados, estos defectos se 
 <a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_vrt.png">VRT</a>
 
 <img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_base.png" width="30%" />
-<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_mut.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_mut7.png" width="30%" />
 <img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_1_vrt.png" width="30%" />
+
+<br>
+<br>
+
+### Scenario: Registrar vehiculo
+
+* Al intentar ir a la sección de Vehículos de la aplicación, no cargaba nada quedando la pantalla totalmente en negro. Este defecto se presento en varios apks modificados con diferentes mutantes. a continuación se muestra evidencia de la comparación con el apk del mutante 7
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_2_base.png">Ejecución apk base</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_2_mut7.png">Ejecución apk mutante 7</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_2_vrt.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_2_base.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_2_mut7.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante7/screenshot_2_vrt.png" width="30%" />
+
+<br>
+<br>
+
+* Cuando se está registrando un vehículo en la aplicación,después de llenar el form y dar click en guardar no carga nada quedando la pantalla totalmente en negro. Este defecto se presento en varios apks modificados con diferentes mutantes. a continuación se muestra evidencia de la comparación con el apk del mutante 63
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante63/screenshot_5_base.png">Ejecución apk base</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante63/screenshot_5_mut63.png">Ejecución apk mutante 63</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante63/screenshot_5_vrt.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante63/screenshot_5_base.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante63/screenshot_5_mut63.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante63/screenshot_5_vrt.png" width="30%" />
+
+<br>
+<br>
+
+* Al intentar registrar un nuevo vehículo en la aplicación, se salía de la aplicación quedando en la pantalla de aplicaciones del celular. Este defecto se presento en varios apks modificados con diferentes mutantes. a continuación se muestra evidencia de la comparación con el apk del mutante 65
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante65/screenshot_3_base.png">Ejecución apk base</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante65/screenshot_3_mut65.png">Ejecución apk mutante 65</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante65/screenshot_3_vrt.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante65/screenshot_3_base.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante65/screenshot_3_mut65.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante65/screenshot_3_vrt.png" width="30%" />
+
+<br>
+<br>
+
+* Cuando se está registrando un vehículo en la aplicación,después de llenar el form y dar click en guardar, se sale de la aplicación llevandonos a la pantalla de inicio del celular. Este defecto se presento en varios apks modificados con diferentes mutantes. a continuación se muestra evidencia de la comparación con el apk del mutante 569
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante569/screenshot_5_base.png">Ejecución apk base</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante569/screenshot_5_mut569.png">Ejecución apk mutante 569</a>
+
+<a href="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante569/screenshot_5_vrt.png">VRT</a>
+
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante569/screenshot_5_base.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante569/screenshot_5_mut569.png" width="30%" />
+<img src="https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/VRT/base-mutante569/screenshot_5_vrt.png" width="30%" />
 
 <br>
 <br>
