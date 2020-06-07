@@ -91,11 +91,11 @@ Desarrollamos un script que contempla los 3 escenarios descritos en la funcional
 
 ### Conclusiones
 
-* Pruebas BDT
+* **Pruebas BDT**
 1. Al probar en sistemas operativos de versiones bajo 5.1 la aplicación base maneja un comportamiento inestable y se reinicia en algunos escenarios pero no de manera frecuente, es esporádico.
 2. Al determinar las funciones base de la aplicación por medio de las pruebas exploratorias, es posible diseñar una estrategia de pruebas que cumpla con un alto indice de efectividad y poder determinar si una aplicación es apta en un tiempo corto.
 3. Continuamos con la inquietud de probar nuestros scripts en una matriz de dispositivos, desconocemos si es mas efectivo crear scripts por tamaños de pantalla o utilizar un step definition para buscar los elementos dentro de la interfaz y que se ejecute la lógica del script, esta inquietud hace que aun incurramos en un posible flaky test.
-* Pruebas VRT
+* **Pruebas VRT**
 
 
 
