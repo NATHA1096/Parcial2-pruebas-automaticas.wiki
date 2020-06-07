@@ -99,6 +99,10 @@ En cuanto a la herramienta, utilizamos lo siguiente para poder automatizar el pr
 5. Es utilizable para N cantidad de mutantes modificando la cota superior del ciclo.
 6. Para cambiar el nombre y ubicación de las imágenes se recomienda generar una ruta personalizada para las mismas en caso que se requiera uso del código fuente. Si es necesario se recomienda creación de step definition para agregar el nombre de las imágenes por parámetro en el script. 
 
+A continuación se encuentra el material que nos indica el funcionamiento de la herramienta de automatización:
+
+![alt-txt](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/pruebas_BDT.gif)
+
 ### Conclusiones
 
 * **Pruebas BDT**
