@@ -69,6 +69,8 @@ Complementando estas pruebas exploratorias pudimos identificar mejoras en la **u
 
 ### Pruebas funcionales con calabash
 
+Desarrollamos un script que contempla los 3 escenarios descritos en la funcionalidades, por medio de este script tomamos 5 capturas de pantalla sumando la cantidad de escenarios y al finalizar el script se genera un reporte en formato HTML que nos indica si los escenarios terminaron satisfactoriamente. Probamos estos 3 escenarios sobre el APK original o base, el cual nos muestra sus resultados en el siguiente enlace 
+
 ### Herramienta de automatización
 
 ### Conclusiones
