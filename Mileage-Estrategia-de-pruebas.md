@@ -69,7 +69,7 @@ Complementando estas pruebas exploratorias pudimos identificar mejoras en la **u
 
 ### Pruebas funcionales con calabash
 
-Desarrollamos un script que contempla los 3 escenarios descritos en la funcionalidades, por medio de este script tomamos 5 capturas de pantalla sumando la cantidad de escenarios y al finalizar el script se genera un reporte en formato HTML que nos indica si los escenarios terminaron satisfactoriamente. Probamos estos 3 escenarios sobre el APK original o base, el cual nos muestra sus resultados en el siguiente enlace [APK_ORIGINAL](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/tree/master/CalabashParcial/base), por otra parte, tomamos 11 mutantes a manera de muestra para poder probar la efectividad de nuestro script sobre las funcionalidades base de la aplicación y hemos encontrado defectos en el 80% de estos mutantes, a continuación vamos a señalar el mutante que corrimos, los defectos que encontramos y el enlace donde se encuentran los resultados del test, si se desea ver los resultados detalladamente se recomienda descargar el archivo HTML y ejecutarlo en el navegador:
+Desarrollamos un script que contempla los 3 escenarios descritos en la funcionalidades, por medio de este script tomamos 5 capturas de pantalla sumando la cantidad de escenarios y al finalizar el script se genera un reporte en formato HTML que nos indica si los escenarios terminaron satisfactoriamente. Probamos estos 3 escenarios sobre el APK original o base, el cual nos muestra sus resultados en el siguiente enlace [APK_ORIGINAL](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/tree/master/CalabashParcial/base), por otra parte, tomamos 11 mutantes a manera de muestra para poder probar la efectividad de nuestro script sobre las funcionalidades base de la aplicación y hemos encontrado defectos en el 80% de estos mutantes, a continuación vamos a señalar el mutante que corrimos, los defectos que encontramos y el enlace donde se encuentran los resultados del test, si se desea ver los resultados detalladamente se recomienda ingresar al siguiente enlace [**reportes**](https://amespinosa11.github.io/Parcial2-pruebas-automaticas/), ya que allí se encuentran desplegados los archivos HTML que almacenan los resultados de las pruebas sobre el app base y los mutantes.
 
 **Resultados del script sobre los mutantes**
 
@@ -91,6 +91,13 @@ Desarrollamos un script que contempla los 3 escenarios descritos en la funcional
 
 ### Herramienta de automatización
 En cuanto a la herramienta, utilizamos lo siguiente para poder automatizar el proceso:
+
+1. Hicimos uso de nodejs para construir una lógica que ejecute el calabash.
+2. Esta lógica trae los mutantes de una localización estándar al esqueleto de pruebas.
+3. Utilizando las funciones shell se ejecuta el script sobre el mutante seleccionado generando un reporte con el numero del mutante.
+4. La lógica esta en el código fuente de este mismo repositorio y se hizo iteración con los 11 mutantes para sacar los reportes.
+5. Es utilizable para N cantidad de mutantes modificando la cota superior del ciclo.
+6. Para cambiar el nombre y ubicación de las imágenes se recomienda generar una ruta personalizada para las mismas en caso que se requiera uso del código fuente. Si es necesario se recomienda creación de step definition para agregar el nombre de las imágenes por parámetro en el script. 
 
 ### Conclusiones
 
