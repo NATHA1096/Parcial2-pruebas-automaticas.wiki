@@ -90,6 +90,7 @@ Desarrollamos un script que contempla los 3 escenarios descritos en la funcional
 ![alt-txt](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/pruebas_BDT.gif)
 
 ### Herramienta de automatización
+En cuanto a la herramienta, utilizamos lo siguiente para poder automatizar el proceso:
 
 ### Conclusiones
 
