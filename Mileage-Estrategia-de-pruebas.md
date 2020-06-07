@@ -63,4 +63,10 @@ Como esta es la primera vez que se realizan pruebas sobre esta aplicación, es c
 
 Complementando estas pruebas exploratorias pudimos identificar mejoras en la **usabilidad**. por ejemplo, no es claro el objetivo de la aplicación ni como debía ser el flujo de navegación para completar las funcionalidades. Además que los diseños no son nada atractivos para el usuario y se siente incomodo al utilizarla.
 
+### Pruebas funcionales con calabash
+
+### Herramienta de automatización
+
+### Conclusiones
+
 
