@@ -69,23 +69,23 @@ Complementando estas pruebas exploratorias pudimos identificar mejoras en la **u
 
 ### Pruebas funcionales con calabash
 
-Desarrollamos un script que contempla los 3 escenarios descritos en la funcionalidades, por medio de este script tomamos 5 capturas de pantalla sumando la cantidad de escenarios y al finalizar el script se genera un reporte en formato HTML que nos indica si los escenarios terminaron satisfactoriamente. Probamos estos 3 escenarios sobre el APK original o base, el cual nos muestra sus resultados en el siguiente enlace [APK_ORIGINAL](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/tree/master/CalabashParcial/base), por otra parte, tomamos 11 mutantes a manera de muestra para poder probar la efectividad de nuestro script sobre las funcionalidades base de la aplicación y hemos encontrado defectos en el 90% de estos mutantes, a continuación vamos a señalar el mutante que corrimos, los defectos que encontramos y el enlace donde se encuentran los resultados del test:
+Desarrollamos un script que contempla los 3 escenarios descritos en la funcionalidades, por medio de este script tomamos 5 capturas de pantalla sumando la cantidad de escenarios y al finalizar el script se genera un reporte en formato HTML que nos indica si los escenarios terminaron satisfactoriamente. Probamos estos 3 escenarios sobre el APK original o base, el cual nos muestra sus resultados en el siguiente enlace [APK_ORIGINAL](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/tree/master/CalabashParcial/base), por otra parte, tomamos 11 mutantes a manera de muestra para poder probar la efectividad de nuestro script sobre las funcionalidades base de la aplicación y hemos encontrado defectos en el 90% de estos mutantes, a continuación vamos a señalar el mutante que corrimos, los defectos que encontramos y el enlace donde se encuentran los resultados del test, si se desea ver los resultados detalladamente se recomienda descargar el archivo HTML y ejecutarlo en el navegador:
 
 **Resultados del script sobre los mutantes**
 
 | **Número de mutante** | **Descripción del defecto** | **Enlace del reporte** | **Tipo de mutante** |
 |----|----|----|----|
-| 3 | La funcionalidad de estadisticas no carga | [MUTANTE3](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/base/reports.html) | Trivial | 
-| 4 |  | SSD 128GB |
-| 7 | Procesador Mediatek MT6737,| RAM 3Gb, SSD 16GB |
-| 24 | Procesador Mediatek MT6737,| RAM 3Gb, SSD 16GB |
-| 55 | Procesador Mediatek MT6737,| RAM 3Gb, SSD 16GB |
-| 63 | Procesador Mediatek MT6737,| RAM 3Gb, SSD 16GB |
-| 65 | Procesador Mediatek MT6737,| RAM 3Gb, SSD 16GB |
-| 124 | Procesador Mediatek MT6737,| RAM 3Gb, SSD 16GB |
-| 132 | Android 9.0 API 28, | 720*1520 |
-| 306 | Android 9.0 API 28, | 720*1520 |
-| 569 | Android 9.0 API 28, | 720*1520 |
+| 3 | La funcionalidad de estadísticas reinicia la aplicación. | [MUTANTE_3](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante3 ) | Trivial | 
+| 4 | La funcionalidad de estadísticas reinicia la aplicación. | [MUTANTE_4](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante4) | Redundante |
+| 7 | No se ejecuta la aplicación. | [MUTANTE_7](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante7) | No nacido |
+| 24 | No hay errores. | [MUTANTE_24](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante24) | Equivalente |
+| 55 | No carga el histórico de la función de recarga de combustible. | [MUTANTE_55](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante55) | Trivial |
+| 63 | El escenario de registrar vehiculo reinicia el app al guardar cambios.| [MUTANTE_63](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante63) | Trivial |
+| 65 | Se reinicia el app al escribir sobre el formulario de registro de vehiculo | [MUTANTE_65](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante65) | Trivial |
+| 124 | No carga el histórico de la función de recarga de combustible. | [MUTANTE_124](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante124) | Redundante |
+| 132 | No se ejecuta la aplicación. | [MUTANTE_132](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante132) | Nacido muerto |
+| 306 | No hay errores, posible diferencia VRT. | [MUTANTE_306](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante306) | Equivalente |
+| 569 | Reinicia el app en el scenario de recarga de combustible y en el de registro de vehiculo | [MUTANTE_569](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante569) | Trivial |
 
 ### Herramienta de automatización
 
