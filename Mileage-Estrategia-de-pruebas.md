@@ -69,7 +69,7 @@ Complementando estas pruebas exploratorias pudimos identificar mejoras en la **u
 
 ### Pruebas funcionales con calabash
 
-Desarrollamos un script que contempla los 3 escenarios descritos en la funcionalidades, por medio de este script tomamos 5 capturas de pantalla sumando la cantidad de escenarios y al finalizar el script se genera un reporte en formato HTML que nos indica si los escenarios terminaron satisfactoriamente. Probamos estos 3 escenarios sobre el APK original o base, el cual nos muestra sus resultados en el siguiente enlace [APK_ORIGINAL](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/tree/master/CalabashParcial/base), por otra parte, tomamos 11 mutantes a manera de muestra para poder probar la efectividad de nuestro script sobre las funcionalidades base de la aplicación y hemos encontrado defectos en el 90% de estos mutantes, a continuación vamos a señalar el mutante que corrimos, los defectos que encontramos y el enlace donde se encuentran los resultados del test, si se desea ver los resultados detalladamente se recomienda descargar el archivo HTML y ejecutarlo en el navegador:
+Desarrollamos un script que contempla los 3 escenarios descritos en la funcionalidades, por medio de este script tomamos 5 capturas de pantalla sumando la cantidad de escenarios y al finalizar el script se genera un reporte en formato HTML que nos indica si los escenarios terminaron satisfactoriamente. Probamos estos 3 escenarios sobre el APK original o base, el cual nos muestra sus resultados en el siguiente enlace [APK_ORIGINAL](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/tree/master/CalabashParcial/base), por otra parte, tomamos 11 mutantes a manera de muestra para poder probar la efectividad de nuestro script sobre las funcionalidades base de la aplicación y hemos encontrado defectos en el 80% de estos mutantes, a continuación vamos a señalar el mutante que corrimos, los defectos que encontramos y el enlace donde se encuentran los resultados del test, si se desea ver los resultados detalladamente se recomienda descargar el archivo HTML y ejecutarlo en el navegador:
 
 **Resultados del script sobre los mutantes**
 
@@ -85,16 +85,16 @@ Desarrollamos un script que contempla los 3 escenarios descritos en la funcional
 | 124 | No carga el histórico de la función de recarga de combustible. | [MUTANTE_124](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante124) | Redundante |
 | 132 | No se ejecuta la aplicación. | [MUTANTE_132](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante132) | Nacido muerto |
 | 306 | No hay errores, posible diferencia VRT. | [MUTANTE_306](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante306) | Equivalente |
-| 569 | Reinicia el app en el scenario de recarga de combustible y en el de registro de vehiculo | [MUTANTE_569](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante569) | Trivial |
+| 569 | Reinicia el app en el escenario de recarga de combustible y en el de registro de vehiculo | [MUTANTE_569](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante569) | Trivial |
 
 ### Herramienta de automatización
 
 ### Conclusiones
 
 * Pruebas BDT
-1.
-2. 
-3. 
+1. Al probar en sistemas operativos de versiones bajo 5.1 la aplicación base maneja un comportamiento inestable y se reinicia en algunos escenarios pero no de manera frecuente, es esporádico.
+2. Al determinar las funciones base de la aplicación por medio de las pruebas exploratorias, es posible diseñar una estrategia de pruebas que cumpla con un alto indice de efectividad y poder determinar si una aplicación es apta en un tiempo corto.
+3. Continuamos con la inquietud de probar nuestros scripts en una matriz de dispositivos, desconocemos si es mas efectivo crear scripts por tamaños de pantalla o utilizar un step definition para buscar los elementos dentro de la interfaz y que se ejecute la lógica del script, esta inquietud hace que aun incurramos en un posible flaky test.
 * Pruebas VRT
 
 
