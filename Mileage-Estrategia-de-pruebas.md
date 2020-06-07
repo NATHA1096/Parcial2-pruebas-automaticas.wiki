@@ -87,6 +87,8 @@ Desarrollamos un script que contempla los 3 escenarios descritos en la funcional
 | 306 | No hay errores, posible diferencia VRT. | [MUTANTE_306](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante306) | Equivalente |
 | 569 | Reinicia el app en el escenario de recarga de combustible y en el de registro de vehiculo | [MUTANTE_569](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/CalabashParcial/mutante569) | Trivial |
 
+![alt-txt](https://github.com/NATHA1096/Parcial2-pruebas-automaticas/blob/master/pruebas_BDT.gif)
+
 ### Herramienta de automatización
 
 ### Conclusiones
